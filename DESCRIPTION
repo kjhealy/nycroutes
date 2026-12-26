@@ -10,7 +10,7 @@ Description: Spatial and tabular data describing the New York City
     schematic mapping.
 License: MIT + file LICENSE
 Depends:
-    R (>= 3.5)
+    R (>= 4.1.0)
 Suggests:
     sf (>= 1.0.0),
     testthat (>= 3.0.0),
